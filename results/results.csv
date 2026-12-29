@@ -1,0 +1,10 @@
+scenario,noise,correct,total,accuracy,WER,top5_accuracy,audio_weight
+Video only,none,1631,1990,81.96,18.04,95.28,
+Audio only (clean),clean,1975,1990,99.25,0.75,99.9,
+Audio + video (clean),clean,1975,1990,99.25,0.75,99.9,0.85
+Audio only (noisy),10 dB,1956,1990,98.29,1.71,99.8,
+Audio + video (noisy),10 dB,1965,1990,98.74,1.26,99.8,0.65
+Audio only (noisy),0 dB,1295,1990,65.08,34.92,83.57,
+Audio + video (noisy),0 dB,1805,1990,90.7,9.3,98.29,0.65
+Audio only (noisy),-5 dB,268,1990,13.47,86.53,30.8,
+Audio + video (noisy),-5 dB,1662,1990,83.52,16.48,95.63,0.4
